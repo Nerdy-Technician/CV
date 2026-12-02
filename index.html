@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Brandon Roff, CV</title>
+  <meta name="description" content="CV of Brandon Roff (Nerdy-Technician): IT help desk and dark web specialist at an Essex MSP, Microsoft, Kaseya and Rewst certified." />
+  <meta property="og:title" content="Brandon Roff, CV" />
+  <meta property="og:description" content="IT help desk and dark web monitoring at an MSP. Microsoft, Kaseya and Rewst certified. RMM scripts and self-hosted tools on GitHub." />
+  <meta property="og:type" content="profile" />
+  <meta property="og:url" content="https://nerdy-technician.github.io/CV/" />
+  <meta property="og:image" content="https://avatars.githubusercontent.com/u/45691205?v=4" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="theme-color" content="#C90000" />
+  <link rel="canonical" href="https://nerdy-technician.github.io/CV/" />
+  <link rel="icon" href="https://avatars.githubusercontent.com/u/45691205?v=4" />
+  <!-- Privacy-friendly analytics by Plausible -->
+  <script async src="https://track.nerdytech.dev/js/pa-W4eMG3k25kH5PjFVaI6Hg.js"></script>
+  <script>
+    window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};
+    plausible.init()
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Brandon Roff",
+    "alternateName": "Nerdy-Technician",
+    "jobTitle": "IT Help Desk & Dark Web Specialist",
+    "worksFor": { "@type": "Organization", "name": "Sedcom" },
+    "address": { "@type": "PostalAddress", "addressRegion": "Essex", "addressCountry": "GB" },
+    "email": "mailto:roffo@nerdytech.dev",
+    "url": "https://nerdy-technician.github.io/CV/",
+    "image": "https://avatars.githubusercontent.com/u/45691205?v=4",
+    "alumniOf": { "@type": "EducationalOrganization", "name": "Seevic College" },
+    "knowsLanguage": ["English", "Welsh"],
+    "hasCredential": [
+      "Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900)",
+      "Microsoft Certified: Azure Fundamentals (AZ-900)",
+      "Microsoft 365 Certified: Fundamentals (MS-900)",
+      "Kaseya Certified Technician in Datto RMM",
+      "Nerdio Cloud Fundamentals (NCF-100)"
+    ],
+    "sameAs": [
+      "https://github.com/Nerdy-Technician",
+      "https://www.linkedin.com/in/brandon-roff/",
+      "https://nerdytech.dev/",
+      "https://masto.nerdy-technician.social/@Roffo"
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --desk: #d9dcde;
+      --desk-ink: #3b4045;
+      --sheet: #ffffff;
+      --side: #f2f3f1;
+      --ink: #16181a;
+      --steel: #565c63;
+      --rule: #d6d9db;
+      --red: #c90000;
+      --sans: "Archivo", system-ui, sans-serif;
+      --mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --desk: #1d1f21; --desk-ink: #b9bec3; }
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0; background: var(--desk); color: var(--ink);
+      font-family: var(--sans); -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    a:hover { color: var(--red); }
+    :focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
+    p, h1, h2, h3, ul { margin: 0; }
+    ul { padding: 0; list-style: none; }
+
+    /* ---------- Desk toolbar (screen only) ---------- */
+    .desk-bar {
+      width: 210mm; max-width: 100%; margin: 0 auto; padding: 18px 0 14px;
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+      color: var(--desk-ink); font-size: 14px;
+    }
+    .desk-bar .actions { display: flex; gap: 8px; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 7px; cursor: pointer;
+      font: 600 14px var(--sans); padding: 8px 14px; border-radius: 6px;
+      border: 1px solid transparent; background: var(--red); color: #fff;
+    }
+    .btn:hover { color: #fff; filter: brightness(1.1); }
+    .btn.quiet { background: transparent; color: var(--desk-ink); border-color: currentColor; }
+    .btn.quiet:hover { color: var(--desk-ink); filter: none; opacity: .8; }
+    .btn svg { width: 15px; height: 15px; fill: currentColor; }
+
+    /* ---------- The sheet ---------- */
+    .sheet {
+      width: 210mm; height: 297mm; margin: 0 auto 48px; overflow: hidden;
+      background: var(--sheet);
+      box-shadow: 0 1px 2px rgba(0,0,0,.12), 0 12px 40px rgba(0,0,0,.16);
+      display: grid; grid-template-rows: auto 1fr;
+      font-size: 8.3pt; line-height: 1.34;
+    }
+    @media screen and (min-width: 1100px) { .sheet, .desk-bar { zoom: 1.18; } }
+
+    /* Header */
+    .head {
+      display: grid; grid-template-columns: 1fr auto; gap: 6mm; align-items: end;
+      padding: 9mm 12mm 5.5mm; border-bottom: 2px solid var(--ink);
+    }
+    .name {
+      font-weight: 850; font-stretch: 125%; letter-spacing: -0.03em;
+      font-size: 34pt; line-height: .88;
+    }
+    .tape {
+      display: inline-block; background: var(--red); color: #fff;
+      font-weight: 700; font-stretch: 112%; line-height: 1.2;
+      clip-path: polygon(0 6%, 1.5% 0, 98.5% 0, 100% 8%, 99.3% 50%, 100% 92%, 98.5% 100%, 1.5% 100%, 0 94%, .7% 50%);
+      -webkit-print-color-adjust: exact; print-color-adjust: exact;
+    }
+    .handle { font-size: 10pt; padding: 1.5px 9px 2px; margin: 3.5mm 0 0 1mm; transform: rotate(-2.5deg); transform-origin: left; }
+    .title { font-size: 12pt; font-weight: 600; margin-top: 3.5mm; }
+    .contact { display: flex; flex-wrap: wrap; gap: 1mm 5mm; margin-top: 2mm; color: var(--steel); font-size: 8.4pt; }
+    .contact a, .contact span { display: inline-flex; align-items: center; gap: 1.4mm; }
+    .contact svg { width: 9pt; height: 9pt; fill: var(--ink); }
+    .photo { position: relative; }
+    .photo img { display: block; width: 27mm; height: 27mm; object-fit: cover; border-radius: 2px; }
+
+    /* Body columns */
+    .body { display: grid; grid-template-columns: 62mm 1fr; min-height: 0; }
+    .side { background: var(--side); padding: 5mm 7mm 6mm 12mm; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .main { padding: 5mm 12mm 6mm 8mm; }
+
+    h2 {
+      font-size: 10pt; font-weight: 750; font-stretch: 112%;
+      display: flex; align-items: center; gap: 2.5mm; margin: 0 0 2.4mm;
+    }
+    h2::after { content: ""; flex: 1; height: 1px; background: var(--rule); }
+    .blk + .blk { margin-top: 4mm; }
+
+    /* Sidebar contents */
+    .skillset + .skillset { margin-top: 2.6mm; }
+    .skillset h3 { font-size: 8.4pt; font-weight: 700; margin-bottom: .6mm; }
+    .skillset p { color: var(--steel); }
+    .skillset b { color: var(--ink); font-weight: 650; }
+    .kv li { display: flex; justify-content: space-between; gap: 3mm; padding: .9mm 0; border-bottom: 1px solid var(--rule); }
+    .kv li:last-child { border-bottom: 0; }
+    .kv span:last-child { color: var(--steel); text-align: right; }
+    .side .note { color: var(--steel); }
+    .side .note + .note { margin-top: 1.4mm; }
+
+    /* Profile */
+    .profile { font-size: 8.9pt; line-height: 1.42; }
+
+    /* Experience */
+    .job + .job { margin-top: 2.4mm; }
+    .job-head { display: flex; justify-content: space-between; align-items: baseline; gap: 4mm; }
+    .job h3 { font-size: 9.6pt; font-weight: 750; }
+    .job h3 span { font-weight: 400; color: var(--steel); }
+    .dates { color: var(--steel); white-space: nowrap; font-variant-numeric: tabular-nums; font-size: 8.2pt; }
+    .now { color: var(--ink); font-weight: 650; }
+    .now::before {
+      content: ""; display: inline-block; width: 5px; height: 5px; border-radius: 50%; margin: 0 1.5mm 1px 0;
+      background: #1e9e57; vertical-align: middle; -webkit-print-color-adjust: exact; print-color-adjust: exact;
+    }
+    .role { margin-top: 1.2mm; }
+    .role h4 { margin: 0; font-size: 8.8pt; font-weight: 650; display: flex; justify-content: space-between; gap: 4mm; }
+    .job ul, .role ul { margin-top: .6mm; }
+    .job li { position: relative; padding-left: 3.2mm; }
+    .job li::before { content: ""; position: absolute; left: 0; top: .62em; width: 1.6mm; height: 1px; background: var(--red); }
+
+    /* Certifications */
+    .certs { display: grid; grid-template-columns: 1fr 1fr; gap: 1.4mm 6mm; }
+    .cert h3 { font-size: 8.8pt; font-weight: 700; display: flex; justify-content: space-between; gap: 3mm; }
+    .cert h3 .dates { font-weight: 400; }
+    .cert p { color: var(--steel); }
+    .cert.wide { grid-column: 1 / -1; }
+
+    /* Projects */
+    .projects li { display: grid; grid-template-columns: 34mm 1fr; gap: 3mm; padding: .9mm 0; border-bottom: 1px solid var(--rule); }
+    .projects li:last-child { border-bottom: 0; }
+    .repo { font-family: var(--mono); font-weight: 600; font-size: 7.9pt; }
+    .projects p { color: var(--steel); }
+    .projects .also { margin-top: 1.6mm; color: var(--steel); }
+    .projects .also a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--red); text-underline-offset: 2px; }
+
+    .contact .online { display: none; }
+
+    /* ---------- Narrow screens: reflow the sheet ---------- */
+    @media screen and (max-width: 830px) {
+      .desk-bar { padding: 14px 16px; }
+      .desk-bar .hint { display: none; }
+      .sheet { width: auto; height: auto; margin: 0 0 24px; box-shadow: none; font-size: 14px; }
+      .head { grid-template-columns: 1fr; padding: 28px 18px 20px; }
+      .photo { order: -1; }
+      .photo img { width: 88px; height: 88px; }
+      .name { font-size: 46px; }
+      .handle { font-size: 15px; margin-top: 14px; }
+      .title { font-size: 18px; margin-top: 14px; }
+      .contact { font-size: 14px; gap: 6px 16px; margin-top: 8px; }
+      .contact svg { width: 14px; height: 14px; }
+      .body { grid-template-columns: 1fr; }
+      .side { order: 2; padding: 24px 18px; }
+      .main { padding: 24px 18px; }
+      h2 { font-size: 17px; margin-bottom: 10px; }
+      .blk + .blk { margin-top: 28px; }
+      .skillset h3, .job h3, .cert h3, .role h4 { font-size: 15px; }
+      .profile { font-size: 15.5px; }
+      .dates { font-size: 13px; }
+      .job + .job { margin-top: 18px; }
+      .job-head, .role h4 { flex-direction: column; gap: 0; }
+      .certs { grid-template-columns: 1fr; gap: 12px; }
+      .projects li { grid-template-columns: 1fr; gap: 2px; padding: 8px 0; }
+      .repo { font-size: 13px; }
+      .skillset + .skillset { margin-top: 14px; }
+      .kv li { padding: 6px 0; }
+    }
+
+    /* ---------- Print: exactly one A4 page ---------- */
+    @page { size: A4; margin: 0; }
+    @media print {
+      body { background: #fff; }
+      .desk-bar { display: none; }
+      .sheet { margin: 0; box-shadow: none; zoom: 1; }
+      .contact .online { display: inline-flex; }
+    }
+  </style>
+</head>
+<body>
+  <div class="desk-bar">
+    <span class="hint">Brandon Roff, CV. Last updated December 2026.</span>
+    <div class="actions">
+      <a class="btn quiet" href="https://github.com/Nerdy-Technician">GitHub</a>
+      <a class="btn" href="Brandon-Roff-CV.pdf" download>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 3h2v10.2l3.6-3.6 1.4 1.4-6 6-6-6 1.4-1.4 3.6 3.6V3zM4 19h16v2H4v-2z"/></svg>Download PDF</a>
+    </div>
+  </div>
+
+  <article class="sheet" aria-label="Curriculum vitae of Brandon Roff">
+    <header class="head">
+      <div>
+        <h1 class="name">Brandon Roff</h1>
+        <p class="tape handle"><a href="https://github.com/Nerdy-Technician">@Nerdy-Technician</a></p>
+        <p class="title">IT Help Desk &amp; Dark Web Specialist</p>
+        <div class="contact">
+          <a href="mailto:roffo@nerdytech.dev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h20v14H2V5zm2 2v.5l8 5 8-5V7H4zm16 2.8-8 5-8-5V17h16V9.8z"/></svg>roffo@nerdytech.dev</a>
+          <a href="https://www.linkedin.com/in/brandon-roff/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2zM7.1 20.5H3.5V9h3.6v11.5zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0z"/></svg>linkedin.com/in/brandon-roff</a>
+          <a href="https://github.com/Nerdy-Technician"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg>github.com/Nerdy-Technician</a>
+          <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Essex, UK</span>
+          <a class="online" href="https://nerdy-technician.github.io/CV/">nerdy-technician.github.io/CV</a>
+        </div>
+      </div>
+      <div class="photo">
+        <img src="https://avatars.githubusercontent.com/u/45691205?v=4" alt="Portrait of Brandon Roff" width="113" height="113" />
+      </div>
+    </header>
+
+    <div class="body">
+      <aside class="side">
+        <section class="blk">
+          <h2>Skills</h2>
+          <div class="skillset">
+            <h3>Support and endpoints</h3>
+            <p><b>Windows and Windows Server</b>, <b>Microsoft Intune</b>, SCCM / MECM, MDT imaging, Active Directory, Hyper-V, Microsoft 365, Google Workspace, hardware and network printers</p>
+          </div>
+          <div class="skillset">
+            <h3>Automation and RMM</h3>
+            <p><b>PowerShell</b>, <b>Bash</b>, <b>Rewst</b>, <b>Datto RMM</b>, Tactical RMM, Python, Ansible, MySQL</p>
+          </div>
+          <div class="skillset">
+            <h3>Security</h3>
+            <p><b>Dark web monitoring</b>, phishing simulation, email security, SPF / DKIM / DMARC, CrowdSec</p>
+          </div>
+          <div class="skillset">
+            <h3>Cloud</h3>
+            <p><b>Microsoft Azure</b>, Azure Virtual Desktop via Nerdio, Microsoft 365 administration</p>
+          </div>
+          <div class="skillset">
+            <h3>Linux and self-hosting</h3>
+            <p><b>Debian and Ubuntu</b> server administration, <b>Docker</b>, homelab, Raspberry Pi, Jellyfin, Uptime Kuma</p>
+          </div>
+          <div class="skillset">
+            <h3>Development</h3>
+            <p>TypeScript, JavaScript, Go (learning), VitePress, Git and GitHub</p>
+          </div>
+        </section>
+
+        <section class="blk">
+          <h2>Education</h2>
+          <div class="skillset">
+            <h3>Seevic College, 2017 – 2019</h3>
+            <p>BTEC Engineering Technology, grade D*D*D</p>
+          </div>
+        </section>
+
+        <section class="blk">
+          <h2>Languages</h2>
+          <ul class="kv">
+            <li><span>English</span><span>native</span></li>
+            <li><span>Welsh</span><span>limited working</span></li>
+          </ul>
+        </section>
+
+        <section class="blk">
+          <h2>Outside work</h2>
+          <p class="note">I run a homelab, write guides at <a href="https://guides.nerdytech.dev">guides.nerdytech.dev</a>, repair hardware and play retro games.</p>
+          <p class="note">Completed the National Citizen Service (2017) and an Outward Bound course (2018).</p>
+        </section>
+      </aside>
+
+      <main class="main">
+        <section class="blk">
+          <h2>Profile</h2>
+          <p class="profile">IT professional with six years in support and engineering, now on the help desk and running dark web monitoring at Sedcom, an Essex MSP. Microsoft, Kaseya and Rewst certified. I automate repetitive work with PowerShell, Bash and Rewst, and publish the scripts and self-hosted tools I build on GitHub.</p>
+        </section>
+
+        <section class="blk">
+          <h2>Experience</h2>
+          <div class="job">
+            <div class="job-head"><h3>Sedcom <span>Managed service provider, Billericay</span></h3><span class="dates now">Mar 2023 – now</span></div>
+            <div class="role">
+              <h4>Dark Web Specialist &amp; Help Desk <span class="dates">May 2025 – now</span></h4>
+              <ul><li>Run dark web monitoring and phishing-awareness services for client businesses using Dark Web ID, BullPhish ID and Graphus.</li></ul>
+            </div>
+            <div class="role">
+              <h4>IT Help Desk Support <span class="dates">Mar 2023 – now</span></h4>
+              <ul>
+                <li>Support client estates across Windows Server, Linux, Microsoft 365 and Google Workspace; manage endpoints with Datto RMM and MDT, and automate repeat jobs with PowerShell and Rewst.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="job">
+            <div class="job-head"><h3>IT Technician <span>Ormiston Park Academy</span></h3><span class="dates">Sep 2021 – Feb 2023</span></div>
+            <ul>
+              <li>Diagnosed hardware and software faults across a secondary school; supported Windows Server, Ubuntu, Hyper-V and digital signage, and imaged devices with SCCM and MDT.</li>
+            </ul>
+          </div>
+          <div class="job">
+            <div class="job-head"><h3>IT Manager <span>Vehicle Repair Service, East Tilbury</span></h3><span class="dates">Jun 2020 – Jul 2021</span></div>
+            <ul><li>Owned the company’s IT end to end: hardware, Windows Server, networking and printers.</li></ul>
+          </div>
+          <div class="job">
+            <div class="job-head"><h3>AOI Engineer <span>DVR Ltd, Basildon</span></h3><span class="dates">Feb 2020 – Jun 2020</span></div>
+            <ul><li>Ran automated optical inspection on a production line, working with MySQL and automation tooling.</li></ul>
+          </div>
+          <div class="job">
+            <div class="job-head"><h3>Earlier roles <span>Homebase and Tune Up</span></h3><span class="dates">2019</span></div>
+          </div>
+        </section>
+
+        <section class="blk">
+          <h2>Certifications</h2>
+          <div class="certs">
+            <div class="cert wide">
+              <h3>Microsoft <span class="dates">2023</span></h3>
+              <p>SC-900 Security, Compliance and Identity Fundamentals; AZ-900 Azure Fundamentals; MS-900 Microsoft 365 Fundamentals</p>
+            </div>
+            <div class="cert">
+              <h3>Kaseya Certified Technician <span class="dates">2025 – 27</span></h3>
+              <p>Datto RMM, Dark Web ID, BullPhish ID, Graphus</p>
+            </div>
+            <div class="cert">
+              <h3>Rewst <span class="dates">2026</span></h3>
+              <p>Foundations, Automation Fundamentals, Automation Builder Basics, Clean Automation</p>
+            </div>
+            <div class="cert">
+              <h3>Nerdio <span class="dates">2026</span></h3>
+              <p>NCF-100 Nerdio Cloud Fundamentals</p>
+            </div>
+            <div class="cert">
+              <h3>PowerDMARC <span class="dates">2024</span></h3>
+              <p>Email Authentication Fundamentals and Advanced</p>
+            </div>
+            <div class="cert">
+              <h3>Google Workspace <span class="dates">2024</span></h3>
+              <p>Administration, security, mail management, deployment planning and change management (7 courses)</p>
+            </div>
+            <div class="cert">
+              <h3>Udemy <span class="dates">2022</span></h3>
+              <p>Administering Microsoft Endpoint Configuration Manager (SCCM); Windows Server 2016</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="blk projects">
+          <h2>Open source</h2>
+          <ul>
+            <li><a class="repo" href="https://jellyglance.com">JellyGlance</a><p>Founder. An admin dashboard for Jellyfin media servers.</p></li>
+            <li><a class="repo" href="https://github.com/Nerdy-Technician/Nerdy-RMMScripts">Nerdy-RMMScripts</a><p>Scripts that extend RMM agents on Windows and Linux. 42 stars.</p></li>
+            <li><a class="repo" href="https://github.com/Nerdy-Technician/LinuxRMM-Script">LinuxRMM-Script</a><p>Installs Tactical RMM agents on Linux without code-signed agents.</p></li>
+            <li><a class="repo" href="https://github.com/Nerdy-Technician/MailBeacon">MailBeacon</a><p>Turns email alerts into Gotify, ntfy and Apprise notifications.</p></li>
+          </ul>
+          <p class="also">Also Intune detection scripts, SnippyCode and NerdyStore. Contributor to <a href="https://homarr.dev/">Homarr</a> and <a href="https://github.com/jl94x4/StreamPilot">Stream Pilot</a>.</p>
+        </section>
+      </main>
+    </div>
+  </article>
+</body>
+</html>
